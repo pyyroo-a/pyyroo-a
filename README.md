@@ -32,11 +32,11 @@
 ### 📡 LIVE TIMING
 
 <!-- LIVE-TIMING:START -->
-**Qatar GP (R22)**
+**Abu Dhabi GP (R23)**
 
-🏆 Winner: **Andrea Kimi Antonelli**<br/>
-🔮 PitWall called it: ❌ winner (had VER) · **2/3** podium<br/>
-📏 Predicted order off by **2.7** places on average
+🏆 Winner: **Max Verstappen**<br/>
+🔮 PitWall called it: ✅ winner · **1/3** podium<br/>
+📏 Predicted order off by **1.9** places on average
 
 <sub>auto-updated every Monday by a GitHub Action, straight from [PitWall's saved predictions](https://github.com/pyyroo-a/Formula-1-Fantasy-Predictor/tree/main/data/snapshots)</sub>
 <!-- LIVE-TIMING:END -->
